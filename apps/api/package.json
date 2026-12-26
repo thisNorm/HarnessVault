@@ -15,7 +15,7 @@
     "setup:resources": "node test/setup-resources.mjs"
   },
   "devDependencies": {
-    "@nestjs/cli": "^12.0.15",
+    "@nestjs/cli": "^12.1.0",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
     "drizzle-kit": "^0.31.11"
